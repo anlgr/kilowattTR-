@@ -2,71 +2,71 @@
   "metadata": {
     "source": "ShiftDelete, LOG & Motor1 TR (Orijinal Görselli Canlı RSS)",
     "is_live": true,
-    "updated_at": "03.12.2026 18:37",
+    "updated_at": "04.12.2026 13:59",
     "total_count": 12
   },
   "hero_slides": [
     {
       "id": 1,
+      "title": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir süreci tamamlandı",
+      "description": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir sürecinin resmi olarak tamamlandığı duyuruldu. Bu konuda yapılan resmi açıklamada, “Türkiye Varlık Fonu (TVF) tarafından 3 Kasım 2026 tarihinde duyurulan Pay D...",
+      "source": "LOG Dergisi",
+      "url": "https://www.log.com.tr/togg-hisselerinin-turkiye-varlik-fonuna-pay-devir-sureci-tamamlandi/",
+      "date": "4 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "TOGG & YERLİ",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/12/1764567749_Togg_T10F-660x371.jpg"
+    },
+    {
+      "id": 2,
       "title": "Lucid Gravity, tek şarjla 1.000 km kat ederek dünya rekoru kırdı!",
       "description": "Lucid Gravity Grand Touring, Fransa'daki zorlu rotasında tam 1.002,98 km yol aldı.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817688/lucid-gravity-tek-sarj-rekor/",
       "date": "3 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "ŞARJ & BATARYA",
       "tagBg": "bg-emerald-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/VzbjkG/s3/lucid-gravity-grand-touring-range-record.jpg"
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "McLaren'ın yeni süper otomobili, hibrit V6 motoruyla 820 bg sunabilir!",
       "description": "McL 820, adına yakışır güç iddiasını çift turboşarjlı hibrit V6 motora borçlu.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817672/mcl-820-bg-hibrit-v6/",
       "date": "3 Aralık 2026",
-      "read_time": "4 dk okuma",
+      "read_time": "5 dk okuma",
       "tag": "EV GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/eoWwxE/s3/mclaren-mcl-820-teaser.jpg"
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Porsche, elektrikli 718'in ilk resmî eskizini paylaştı!",
       "description": "Erken tasarım örnekleri, Boxster'ın orta motor oranlarını korurken Taycan'ın tasarım dilini benimsiyor.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817526/porsche-718-ev-ilk-eskiz/",
       "date": "2 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "EV GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg"
-    },
-    {
-      "id": 4,
-      "title": "Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri belli oldu",
-      "description": "Otomobil gazetecisi Emre Özpeynirci tarafından yapılan paylaşıma göre Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri şunlar oldu: 1) Togg T10X (4.265 adet) 2) Togg T10F (2.537 adet) ...",
-      "source": "LOG Dergisi",
-      "url": "https://www.log.com.tr/turkiyede-kasim-ayinda-en-cok-satilan-sifir-elektrikli-otomobil-modelleri-belli-oldu/",
-      "date": "2 Aralık 2026",
       "read_time": "6 dk okuma",
       "tag": "EV GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/09/1756876852_T10X-660x371.jpg"
+      "imageUrl": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg"
     }
   ],
   "news_list": [
     {
       "id": 5,
-      "title": "Apartman ve sitelerde ev tipi prizle şarj yasaklanıyor!",
-      "description": "Elektrikli otomobil sahipleri için yeni dönem.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/817442/yeni-apartman-sarj-yonetmeligi-2026/",
+      "title": "Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri belli oldu",
+      "description": "Otomobil gazetecisi Emre Özpeynirci tarafından yapılan paylaşıma göre Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri şunlar oldu: 1) Togg T10X (4.265 adet) 2) Togg T10F (2.537 adet) ...",
+      "source": "LOG Dergisi",
+      "url": "https://www.log.com.tr/turkiyede-kasim-ayinda-en-cok-satilan-sifir-elektrikli-otomobil-modelleri-belli-oldu/",
       "date": "2 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/8MYnW/s3/opel-grandland-x-hybrid-charging.jpg"
+      "tag": "EV GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/09/1756876852_T10X-660x371.jpg"
     },
     {
       "id": 6,
@@ -102,7 +102,7 @@
       "read_time": "6 dk okuma",
       "tag": "TOGG & YERLİ",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/12/1764567749_Togg_T10F-660x371.jpg"
+      "imageUrl": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": 9,
@@ -132,63 +132,63 @@
   "all_articles": [
     {
       "id": 1,
+      "title": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir süreci tamamlandı",
+      "description": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir sürecinin resmi olarak tamamlandığı duyuruldu. Bu konuda yapılan resmi açıklamada, “Türkiye Varlık Fonu (TVF) tarafından 3 Kasım 2026 tarihinde duyurulan Pay D...",
+      "source": "LOG Dergisi",
+      "url": "https://www.log.com.tr/togg-hisselerinin-turkiye-varlik-fonuna-pay-devir-sureci-tamamlandi/",
+      "date": "4 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "TOGG & YERLİ",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/12/1764567749_Togg_T10F-660x371.jpg"
+    },
+    {
+      "id": 2,
       "title": "Lucid Gravity, tek şarjla 1.000 km kat ederek dünya rekoru kırdı!",
       "description": "Lucid Gravity Grand Touring, Fransa'daki zorlu rotasında tam 1.002,98 km yol aldı.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817688/lucid-gravity-tek-sarj-rekor/",
       "date": "3 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "ŞARJ & BATARYA",
       "tagBg": "bg-emerald-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/VzbjkG/s3/lucid-gravity-grand-touring-range-record.jpg"
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "McLaren'ın yeni süper otomobili, hibrit V6 motoruyla 820 bg sunabilir!",
       "description": "McL 820, adına yakışır güç iddiasını çift turboşarjlı hibrit V6 motora borçlu.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817672/mcl-820-bg-hibrit-v6/",
       "date": "3 Aralık 2026",
-      "read_time": "4 dk okuma",
+      "read_time": "5 dk okuma",
       "tag": "EV GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/eoWwxE/s3/mclaren-mcl-820-teaser.jpg"
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Porsche, elektrikli 718'in ilk resmî eskizini paylaştı!",
       "description": "Erken tasarım örnekleri, Boxster'ın orta motor oranlarını korurken Taycan'ın tasarım dilini benimsiyor.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/817526/porsche-718-ev-ilk-eskiz/",
       "date": "2 Aralık 2026",
-      "read_time": "5 dk okuma",
+      "read_time": "6 dk okuma",
       "tag": "EV GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg"
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri belli oldu",
       "description": "Otomobil gazetecisi Emre Özpeynirci tarafından yapılan paylaşıma göre Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri şunlar oldu: 1) Togg T10X (4.265 adet) 2) Togg T10F (2.537 adet) ...",
       "source": "LOG Dergisi",
       "url": "https://www.log.com.tr/turkiyede-kasim-ayinda-en-cok-satilan-sifir-elektrikli-otomobil-modelleri-belli-oldu/",
       "date": "2 Aralık 2026",
-      "read_time": "6 dk okuma",
+      "read_time": "3 dk okuma",
       "tag": "EV GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/09/1756876852_T10X-660x371.jpg"
-    },
-    {
-      "id": 5,
-      "title": "Apartman ve sitelerde ev tipi prizle şarj yasaklanıyor!",
-      "description": "Elektrikli otomobil sahipleri için yeni dönem.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/817442/yeni-apartman-sarj-yonetmeligi-2026/",
-      "date": "2 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/8MYnW/s3/opel-grandland-x-hybrid-charging.jpg"
     },
     {
       "id": 6,
@@ -224,7 +224,7 @@
       "read_time": "6 dk okuma",
       "tag": "TOGG & YERLİ",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/12/1764567749_Togg_T10F-660x371.jpg"
+      "imageUrl": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": 9,
