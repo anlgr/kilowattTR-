@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://kilowattgunlugu.com.tr/sitemap.xml',
+    sitemap: 'https://www.kilowattgunlugu.com.tr/sitemap.xml',
   };
 }

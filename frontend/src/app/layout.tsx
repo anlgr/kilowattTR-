@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kilowattgunlugu.com.tr"),
+  metadataBase: new URL("https://www.kilowattgunlugu.com.tr"),
   alternates: {
     canonical: "/",
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "elektrikli otomobil haberleri",
   ],
   verification: {
-    google: "d7jp6XvH4wiu_voqDUBpsyHKmrIBrQEuHTss1t3E6KM",
+    google: "TQJGQ5KBybmhcPRXk3LHbNgLEy4zuAJhxuQnZe_Jqaw",
   },
   openGraph: {
     title: "KilowattGünlüğü | Sürücünün EV & Mobilite Rehberi",
@@ -63,10 +63,6 @@ export default function RootLayout({
   return (
     <html lang="tr" className="scroll-smooth">
       <head>
-        <meta
-          name="google-site-verification"
-          content="d7jp6XvH4wiu_voqDUBpsyHKmrIBrQEuHTss1t3E6KM"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
