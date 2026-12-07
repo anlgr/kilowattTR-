@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Türkiye Şarj Ağları Güncel kWh Fiyat Tarifeleri",
-    "scraped_at": "2026-12-06T23:04:16.949971",
-    "display_date": "06.12.2026 23:04",
+    "scraped_at": "2026-12-07T16:39:41.075762",
+    "display_date": "07.12.2026 16:39",
     "currency": "TRY",
     "unit": "TL/kWh"
   },
@@ -26,7 +26,7 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "trugo",
@@ -46,7 +46,7 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "esarj",
@@ -67,7 +67,7 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     }
   ],
   "residential": [
@@ -89,7 +89,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "home-ac",
@@ -108,7 +108,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     }
   ],
   "all_tariffs": [
@@ -131,7 +131,7 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "trugo",
@@ -151,7 +151,7 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "esarj",
@@ -172,7 +172,7 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "home-night",
@@ -192,7 +192,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     },
     {
       "id": "home-ac",
@@ -211,7 +211,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "06.12.2026 23:04"
+      "updated_at": "07.12.2026 16:39"
     }
   ]
 }
