@@ -2124,23 +2124,37 @@ export default function Home() {
               </div>
 
               <div className="space-y-2.5">
-                {vehicles.slice(0, 5).map((veh, i) => (
-                  <div
-                    key={veh.id}
-                    className="flex items-center justify-between text-xs p-2 rounded-lg hover:bg-slate-50 transition-colors"
-                  >
-                    <div className="flex items-center gap-2.5">
-                      <span className="font-mono font-black text-slate-400 text-sm w-4">#{i + 1}</span>
-                      <div>
-                        <div className="font-bold text-slate-900">{veh.brand} {veh.model}</div>
-                        <div className="text-[10px] text-slate-500">{veh.wltp_range_km} km WLTP</div>
+                {[
+                  'togg-t10f-v2-long-range',
+                  'togg-t10x-v2-long-range',
+                  'tesla-model-y-sr-rwd',
+                  'byd-seal-awd',
+                  'volvo-ex30-single-er',
+                ]
+                  .map((id) => vehicles.find((v) => v.id === id))
+                  .filter((v): v is Vehicle => Boolean(v))
+                  .map((veh, i) => (
+                    <button
+                      type="button"
+                      key={veh.id}
+                      onClick={() => {
+                        setSelectedVehicleId(veh.id);
+                        navigateToSection('hesaplayici', 'hesaplayici');
+                      }}
+                      className="w-full flex items-center justify-between text-left text-xs p-2 rounded-lg hover:bg-slate-50 transition-colors cursor-pointer"
+                    >
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <span className="font-mono font-black text-slate-400 text-sm w-5 shrink-0">#{i + 1}</span>
+                        <div className="min-w-0">
+                          <div className="font-bold text-slate-900 truncate">{veh.brand} {veh.model}</div>
+                          <div className="text-[10px] text-slate-500 truncate">{veh.trim}</div>
+                        </div>
                       </div>
-                    </div>
-                    <span className="font-mono font-bold text-emerald-700 text-xs">
-                      {(veh.price_try / 1000000).toFixed(2)} M ₺
-                    </span>
-                  </div>
-                ))}
+                      <span className="font-mono font-bold text-cyan-700 text-xs shrink-0 ml-2">
+                        {veh.wltp_range_km} km
+                      </span>
+                    </button>
+                  ))}
               </div>
             </div>
 
