@@ -747,7 +747,7 @@ export default function Home() {
               <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 font-mono flex items-center">
                 KILOWATT<span className="text-cyan-600">GÜNLÜĞÜ</span>
                 <span className="ml-2 rounded-md bg-cyan-50 px-2 py-0.5 text-xs font-bold text-cyan-700 border border-cyan-200 font-sans">
-                  .COM
+                  .COM.TR
                 </span>
               </div>
               <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-slate-400 mt-0.5">

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kilowattgunlugu.com"),
+  metadataBase: new URL("https://kilowattgunlugu.com.tr"),
   alternates: {
     canonical: "/",
   },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "KilowattGünlüğü",
     "kilowatt gunlugu",
     "kilowattgunlugu",
-    "kilowattgunlugu.com",
+    "kilowattgunlugu.com.tr",
     "elektrikli araç şarj maliyeti hesaplama",
     "Togg T10X menzil",
     "Togg T10F menzil",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       "Türkiye'deki elektrikli araçların gerçek otoyol/kış menzilleri, canlı ZES-Trugo-Eşarj kWh tarifeleri ve 81 il şarj rota planlayıcısı.",
     type: "website",
     locale: "tr_TR",
-    url: "https://kilowattgunlugu.com",
+    url: "https://kilowattgunlugu.com.tr",
     siteName: "KilowattGünlüğü",
   },
   robots: {
@@ -53,8 +53,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "KilowattGünlüğü",
-    alternateName: ["kilowattgunlugu", "Kilowatt Günlüğü", "kilowattgunlugu.com"],
-    url: "https://kilowattgunlugu.com",
+    alternateName: ["kilowattgunlugu", "Kilowatt Günlüğü", "kilowattgunlugu.com.tr"],
+    url: "https://kilowattgunlugu.com.tr",
     description:
       "Türkiye'deki elektrikli araçların gerçek menzil verileri, ZES, Trugo, Eşarj güncel kWh tarifeleri ve 81 il uzun yol şarj rota planlayıcısı.",
     inLanguage: "tr-TR",
