@@ -115,11 +115,11 @@ def render_slide_image(slide: Dict[str, Any], slide_idx: int, total_slides: int,
         color = (6, 182, 212) if i <= slide_idx else (51, 65, 85)
         draw.rounded_rectangle([x0, 68, x0 + bar_w, 80], radius=6, fill=color)
 
-    # Üst Marka Başlığı (KILOWATGÜNLÜĞÜM)
+    # Üst Marka Başlığı (KILOWATTGÜNLÜĞÜM.COM)
     brand_font = get_font(40, bold=True)
     sub_font = get_font(22, bold=True)
     draw.rounded_rectangle([260, 115, 820, 185], radius=22, fill=(15, 23, 42), outline=(6, 182, 212), width=2)
-    b_text = "KILOWATGÜNLÜĞÜM"
+    b_text = "KILOWATTGÜNLÜĞÜM.COM"
     bbox = draw.textbbox((0, 0), b_text, font=brand_font)
     draw.text(((WIDTH - (bbox[2] - bbox[0])) // 2, 124), b_text, font=brand_font, fill=(255, 255, 255))
 
@@ -225,7 +225,7 @@ def render_slide_image(slide: Dict[str, Any], slide_idx: int, total_slides: int,
 
     # En Alt Çağrı Bandı (CTA)
     cta_font = get_font(28, bold=True)
-    cta_text = "Detaylı hesaplayıcı ve canlı veriler için: KilowatGünlüğüm"
+    cta_text = "Detaylı hesaplayıcı ve canlı veriler için: kilowattgunlugum.com"
     cb = draw.textbbox((0, 0), cta_text, font=cta_font)
     draw.text(((WIDTH - (cb[2] - cb[0])) // 2, HEIGHT - 125), cta_text, font=cta_font, fill=(148, 163, 184))
 
@@ -283,10 +283,10 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
             "accent": (6, 182, 212),
             "title": "Kendi Aracınla Anında Hesapla!",
             "kpi_label": "ÜCRETSİZ ŞARJ & ROTA HESAPLAYICI",
-            "kpi_value": "KILOWAT GÜNLÜĞÜM",
+            "kpi_value": "KILOWATT GÜNLÜĞÜM",
             "kpi_sub": "Togg T10F, T10X, Tesla Model Y ve BYD modelleri tek sitede!",
-            "subtitle": "Kendi aracının maliyetini hesaplamak için profildeki KilowatGünlüğüm linkine tıkla, takip etmeyi unutma!",
-            "voice": "Kendi elektrikli aracının şarj maliyetini saniyeler içinde hesaplamak için profildeki Kilowat Günlüğüm linkine tıkla, yeni veriler için takip etmeyi unutma!",
+            "subtitle": "Kendi aracının maliyetini hesaplamak için profildeki kilowattgunlugum.com linkine tıkla, takip etmeyi unutma!",
+            "voice": "Kendi elektrikli aracının şarj maliyetini saniyeler içinde hesaplamak için profildeki Kilowatt Günlüğüm linkine tıkla, yeni veriler için takip etmeyi unutma!",
         },
     ]
 
@@ -332,10 +332,10 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
             "accent": (6, 182, 212),
             "title": "Kendi Rotanı Şimdi Planla!",
             "kpi_label": "TÜRKİYE'NİN 81 İLİ İÇİN ÜCRETSİZ",
-            "kpi_value": "KILOWAT GÜNLÜĞÜM",
+            "kpi_value": "KILOWATT GÜNLÜĞÜM",
             "kpi_sub": "Hangi şehirde, hangi tesiste kaç dk şarj edeceğini anında gör!",
-            "subtitle": "Kendi şehrinden gideceğin rotayı hesaplamak için bio'daki KilowatGünlüğüm linkine tıkla!",
-            "voice": "Kendi şehrinden gideceğin rotayı ve şarj duraklarını hesaplamak için profildeki Kilowat Günlüğüm linkine hemen tıkla!",
+            "subtitle": "Kendi şehrinden gideceğin rotayı hesaplamak için bio'daki kilowattgunlugum.com linkine tıkla!",
+            "voice": "Kendi şehrinden gideceğin rotayı ve şarj duraklarını hesaplamak için profildeki Kilowatt Günlüğüm linkine hemen tıkla!",
         },
     ]
 
@@ -378,10 +378,10 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
             "accent": (6, 182, 212),
             "title": "Tüm Modelleri Yan Yana Kıyasla!",
             "kpi_label": "MENZİL REHBERİ & KIYASLAMA",
-            "kpi_value": "KILOWAT GÜNLÜĞÜM",
+            "kpi_value": "KILOWATT GÜNLÜĞÜM",
             "kpi_sub": "Otoyol, Kış ve Şehir İçi gerçek tüketim rehberi yayında!",
-            "subtitle": "16 elektrikli aracın gerçek menzil kıyaslaması için profildeki KilowatGünlüğüm linkine göz at!",
-            "voice": "On altı popüler elektrikli aracın gerçek kış ve otoyol menzil kıyaslaması için profildeki Kilowat Günlüğüm linkine göz atmayı unutma!",
+            "subtitle": "16 elektrikli aracın gerçek menzil kıyaslaması için profildeki kilowattgunlugum.com linkine göz at!",
+            "voice": "On altı popüler elektrikli aracın gerçek kış ve otoyol menzil kıyaslaması için profildeki Kilowatt Günlüğüm linkine göz atmayı unutma!",
         },
     ]
 
@@ -437,10 +437,10 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
             "accent": (6, 182, 212),
             "title": "Tüm Haberler ve Tarifeler Tek Adreste!",
             "kpi_label": "HER GÜN CANLI GÜNCELLENİR",
-            "kpi_value": "KILOWAT GÜNLÜĞÜM",
+            "kpi_value": "KILOWATT GÜNLÜĞÜM",
             "kpi_sub": "Elektrikli araç dünyasından geri kalmamak için takip et!",
-            "subtitle": "Haberlerin detayları ve şarj hesaplayıcı için profildeki KilowatGünlüğüm linkine tıkla!",
-            "voice": "Haberlerin tüm detayları ve güncel şarj hesaplayıcı için profildeki Kilowat Günlüğüm linkine tıkla, bizi takip etmeyi unutma!",
+            "subtitle": "Haberlerin detayları ve şarj hesaplayıcı için profildeki kilowattgunlugum.com linkine tıkla!",
+            "voice": "Haberlerin tüm detayları ve güncel şarj hesaplayıcı için profildeki Kilowatt Günlüğüm linkine tıkla, bizi takip etmeyi unutma!",
         }
     )
     news_caption_block = "\n".join(news_caption_lines)
@@ -456,8 +456,8 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
                 f"🔹 Trugo 180+ kW: {trugo_hpc:.2f} ₺/kWh\n"
                 f"🔹 ZES DC / HPC: {zes_dc:.2f} – {zes_hpc:.2f} ₺/kWh\n"
                 f"🏠 Evde Gece Şarjı (22:00-06:00): {ev_gece:.2f} ₺/kWh\n\n"
-                "👉 Kendi aracınızın maliyetini saniyeler içinde hesaplamak için profildeki KilowatGünlüğüm linkine tıklayın!\n\n"
-                "#elektrikliaraç #togg #t10x #t10f #teslamodely #trugo #zes #eşarj #kilowatgunlugum #otomobil"
+                "👉 Kendi aracınızın maliyetini saniyeler içinde hesaplamak için profildeki kilowattgunlugum.com linkine tıklayın!\n\n"
+                "#elektrikliaraç #togg #t10x #t10f #teslamodely #trugo #zes #eşarj #kilowattgunlugum #otomobil"
             ),
         },
         "2": {
@@ -469,8 +469,8 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
                 "📍 Rota: 480 km (O-5 Otoyolu • 120 km/s)\n"
                 "⚡ Önerilen Mola: Oksijen Susurluk (~22 dk tek şarj)\n"
                 f"💰 Togg T10F Yol Şarjı: ~{t10f_ist_izm_cost} ₺ | Benzinli: ~1.545 ₺\n\n"
-                "👉 81 il arası kendi rotanızı planlamak için profildeki KilowatGünlüğüm linkine tıklayın!\n\n"
-                "#toggt10f #togg #elektrikliotomobil #istanbulizmir #uzunyol #trugo #kilowatgunlugum"
+                "👉 81 il arası kendi rotanızı planlamak için profildeki kilowattgunlugum.com linkine tıklayın!\n\n"
+                "#toggt10f #togg #elektrikliotomobil #istanbulizmir #uzunyol #trugo #kilowattgunlugum"
             ),
         },
         "3": {
@@ -483,7 +483,7 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
                 "🔹 Togg T10X Uzun Menzil: 360 km (WLTP 523 km)\n"
                 "🔹 Tesla Model Y SR: 325 km (WLTP 466 km)\n\n"
                 "💡 İpucu: Yola çıkmadan aracı şarja takılıyken ön ısıtma yaparak +40 km'ye kadar menzil kazanabilirsiniz!\n\n"
-                "#elektrikliaraç #kışmenzili #togg #tesla #byd #kilowatgunlugum #otomobilrehberi"
+                "#elektrikliaraç #kışmenzili #togg #tesla #byd #kilowattgunlugum #otomobilrehberi"
             ),
         },
         "4": {
@@ -493,8 +493,8 @@ def build_templates() -> Dict[str, Dict[str, Any]]:
             "caption": (
                 f"🔥 45 saniyede günün en önemli elektrikli otomobil haberleri ({datetime.now().strftime('%d.%m.%Y')})!\n\n"
                 f"{news_caption_block}\n\n"
-                "👉 Canlı haberler, güncel şarj tarifeleri ve 81 il rota planlayıcı için profildeki KilowatGünlüğüm linkine tıklayın!\n\n"
-                "#evgündem #elektrikliaraç #otomobilhaberleri #togg #tesla #byd #kilowatgunlugum"
+                "👉 Canlı haberler, güncel şarj tarifeleri ve 81 il rota planlayıcı için profildeki kilowattgunlugum.com linkine tıklayın!\n\n"
+                "#evgündem #elektrikliaraç #otomobilhaberleri #togg #tesla #byd #kilowattgunlugum"
             ),
         },
     }
@@ -512,8 +512,8 @@ async def create_short_video(template_key: str, voice: str = VOICE_MALE) -> Path
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
 
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    final_mp4 = OUTPUT_DIR / f"kilowatgunlugum_{tpl['slug']}_{timestamp}.mp4"
-    caption_txt = OUTPUT_DIR / f"kilowatgunlugum_{tpl['slug']}_{timestamp}_aciklama.txt"
+    final_mp4 = OUTPUT_DIR / f"kilowattgunlugum_{tpl['slug']}_{timestamp}.mp4"
+    caption_txt = OUTPUT_DIR / f"kilowattgunlugum_{tpl['slug']}_{timestamp}_aciklama.txt"
 
     print(f"\n🎬 Video hazırlanıyor: {tpl['label']}")
     print(f"🎙️ Seslendirme: {voice} | Slayt sayısı: {len(slides)}")

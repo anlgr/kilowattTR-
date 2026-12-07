@@ -358,7 +358,7 @@ export default function Home() {
       tag: "ÖNE ÇIKAN HABER",
       tagBg: "bg-red-600 text-white",
       date: "20 Kasım 2026",
-      source: "KilowatGünlüğüm Haber Merkezi",
+      source: "KilowattGünlüğüm Haber Merkezi",
       url: "https://news.google.com/search?q=elektrikli+otomobil&hl=tr&gl=TR&ceid=TR:tr",
       title: "Türkiye Otoyollarında 300 kW+ HPC Şarj Koridoru Genişliyor: Dinlenme Tesislerinde Kapasite %35 Arttı",
       description: "İstanbul - İzmir (O-5) ve İstanbul - Ankara (O-4) otoyol dinlenme tesislerindeki Trugo ve ZES ultra hızlı şarj istasyonlarının soket sayıları artırılarak seyahat süreleri kısaltıldı.",
@@ -369,7 +369,7 @@ export default function Home() {
       tag: "TARİFE RAPORU",
       tagBg: "bg-cyan-600 text-white",
       date: "20 Kasım 2026",
-      source: "KilowatGünlüğüm Veri Merkezi",
+      source: "KilowattGünlüğüm Veri Merkezi",
       url: "https://www.trugo.com.tr",
       title: "ZES, Trugo ve Eşarj Kasım 2026 Tarifeleri Karşılaştırması: En Hızlı ve En Uygun Şarj Hangisi?",
       description: "Operatörlerin resmi sayfalarından çekilen canlı verilere göre DC Ultra HPC tarifeleri 10.40 - 10.99 ₺/kWh seviyesinde dengelendi.",
@@ -745,7 +745,10 @@ export default function Home() {
             </div>
             <div>
               <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 font-mono flex items-center">
-                KILOWAT<span className="text-cyan-600">GÜNLÜĞÜM</span>
+                KILOWATT<span className="text-cyan-600">GÜNLÜĞÜM</span>
+                <span className="ml-2 rounded-md bg-cyan-50 px-2 py-0.5 text-xs font-bold text-cyan-700 border border-cyan-200 font-sans">
+                  .COM
+                </span>
               </div>
               <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-slate-400 mt-0.5">
                 S Ü R Ü C Ü N Ü N &nbsp; E V &nbsp; R E H B E R İ
@@ -2501,8 +2504,8 @@ export default function Home() {
                 <Zap className="h-5 w-5 fill-current" />
               </div>
               <div>
-                <span className="font-extrabold text-slate-900 font-mono text-base">KILOWAT<span className="text-cyan-700">GÜNLÜĞÜM</span></span>
-                <p className="text-[11px] text-slate-400">© 2026 KilowatGünlüğüm • Türkiye Elektrikli Araç & Şarj Portalı. Tüm hakları saklıdır.</p>
+                <span className="font-extrabold text-slate-900 font-mono text-base">KILOWATT<span className="text-cyan-700">GÜNLÜĞÜM</span></span>
+                <p className="text-[11px] text-slate-400">© 2026 KilowattGünlüğüm • Türkiye Elektrikli Araç & Şarj Portalı. Tüm hakları saklıdır.</p>
               </div>
             </div>
 

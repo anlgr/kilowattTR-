@@ -2,17 +2,18 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kilowatt-tr.vercel.app"),
+  metadataBase: new URL("https://kilowattgunlugum.com"),
   alternates: {
     canonical: "/",
   },
-  title: "KilowatGünlüğüm | Türkiye Elektrikli Araç, Şarj Maliyeti & Menzil Portalı",
+  title: "KilowattGünlüğüm | Türkiye Elektrikli Araç, Şarj Maliyeti & Menzil Portalı",
   description:
-    "KilowatGünlüğüm: Türkiye'deki elektrikli araçların (Togg T10X, Togg T10F, Tesla Model Y, BYD) gerçek menzil verileri, ZES, Trugo, Eşarj güncel kWh tarifeleri, 81 il uzun yol şarj rota planlayıcısı ve maliyet hesaplayıcısı.",
+    "KilowattGünlüğüm: Türkiye'deki elektrikli araçların (Togg T10X, Togg T10F, Tesla Model Y, BYD) gerçek menzil verileri, ZES, Trugo, Eşarj güncel kWh tarifeleri, 81 il uzun yol şarj rota planlayıcısı ve maliyet hesaplayıcısı.",
   keywords: [
-    "KilowatGünlüğüm",
-    "kilowat gunlugum",
-    "kilowatgunlugum",
+    "KilowattGünlüğüm",
+    "kilowatt gunlugum",
+    "kilowattgunlugum",
+    "kilowattgunlugum.com",
     "elektrikli araç şarj maliyeti hesaplama",
     "Togg T10X menzil",
     "Togg T10F menzil",
@@ -26,12 +27,13 @@ export const metadata: Metadata = {
     google: "d7jp6XvH4wiu_voqDUBpsyHKmrIBrQEuHTss1t3E6KM",
   },
   openGraph: {
-    title: "KilowatGünlüğüm | Sürücünün EV & Mobilite Rehberi",
+    title: "KilowattGünlüğüm | Sürücünün EV & Mobilite Rehberi",
     description:
       "Türkiye'deki elektrikli araçların gerçek otoyol/kış menzilleri, canlı ZES-Trugo-Eşarj kWh tarifeleri ve 81 il şarj rota planlayıcısı.",
     type: "website",
     locale: "tr_TR",
-    siteName: "KilowatGünlüğüm",
+    url: "https://kilowattgunlugum.com",
+    siteName: "KilowattGünlüğüm",
   },
   robots: {
     index: true,
@@ -50,9 +52,9 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "KilowatGünlüğüm",
-    alternateName: ["kilowatgunlugum", "Kilowat Günlüğüm"],
-    url: "https://kilowatt-tr.vercel.app",
+    name: "KilowattGünlüğüm",
+    alternateName: ["kilowattgunlugum", "Kilowatt Günlüğüm", "kilowattgunlugum.com"],
+    url: "https://kilowattgunlugum.com",
     description:
       "Türkiye'deki elektrikli araçların gerçek menzil verileri, ZES, Trugo, Eşarj güncel kWh tarifeleri ve 81 il uzun yol şarj rota planlayıcısı.",
     inLanguage: "tr-TR",
