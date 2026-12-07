@@ -489,27 +489,44 @@ export default function Home() {
       name: "Eşarj (Enerjisa)",
       short_name: "Eşarj",
       logo_color: "#ff5500",
-      ac_rate_tl: 9.40,
-      dc_60kw_rate_tl: 11.90,
-      dc_120kw_rate_tl: 12.90,
-      dc_180kw_plus_rate_tl: 13.50,
+      ac_rate_tl: 9.90,
+      dc_60kw_rate_tl: 13.50,
+      dc_120kw_rate_tl: 13.90,
+      dc_180kw_plus_rate_tl: 14.90,
       member_discount_percent: 10,
       overtime_fee_tl_min: 1.00,
       station_count: 2350,
       supported_sockets: ["Type 2 (AC)", "CCS2 (DC)", "CHAdeMO"],
       source_url: "https://esarj.com/fiyat-tarifesi",
       status: "verified",
-      updated_at: "Kasım 2026"
+      updated_at: "Aralık 2026"
+    },
+    {
+      id: "astor",
+      name: "Astor Şarj (Astor Enerji)",
+      short_name: "Astor Şarj",
+      logo_color: "#e11d48",
+      ac_rate_tl: 9.89,
+      dc_60kw_rate_tl: 13.99,
+      dc_120kw_rate_tl: 13.99,
+      dc_180kw_plus_rate_tl: 13.99,
+      member_discount_percent: 0,
+      overtime_fee_tl_min: 1.00,
+      station_count: 950,
+      supported_sockets: ["CCS2 (DC 180-360kW HPC)", "Type 2 (AC 22kW)"],
+      source_url: "https://astorsarj.com.tr",
+      status: "verified",
+      updated_at: "Aralık 2026"
     },
     {
       id: "home-night",
       name: "Evde Şarj (3 Zamanlı Gece)",
       short_name: "Ev (Gece 22-06)",
       logo_color: "#0284c7",
-      ac_rate_tl: 2.35,
-      dc_60kw_rate_tl: 2.35,
-      dc_120kw_rate_tl: 2.35,
-      dc_180kw_plus_rate_tl: 2.35,
+      ac_rate_tl: 3.26,
+      dc_60kw_rate_tl: 3.26,
+      dc_120kw_rate_tl: 3.26,
+      dc_180kw_plus_rate_tl: 3.26,
       member_discount_percent: 0,
       overtime_fee_tl_min: 0,
       station_count: 0,
@@ -718,13 +735,15 @@ export default function Home() {
               <Radio className="h-3.5 w-3.5 animate-pulse text-cyan-600" /> CANLI PİYASA
             </span>
             <span className="text-slate-300">|</span>
-            <span>EPDK Ev Gece: <strong className="text-emerald-700 font-mono">2.35 ₺/kWh</strong></span>
+            <span>EPDK Ev Gece: <strong className="text-emerald-700 font-mono">3.26 ₺/kWh</strong></span>
+            <span className="text-slate-300">|</span>
+            <span>Astor DC: <strong className="text-rose-700 font-mono">13.99 ₺/kWh</strong></span>
             <span className="text-slate-300">|</span>
             <span>Trugo HPC: <strong className="text-slate-800 font-mono">14.98 ₺/kWh</strong></span>
             <span className="text-slate-300">|</span>
-            <span>ZES DC / HPC: <strong className="text-slate-800 font-mono">12.99 – 16.49 ₺/kWh</strong></span>
+            <span>Eşarj DC: <strong className="text-orange-700 font-mono">14.90 ₺/kWh</strong></span>
             <span className="text-slate-300">|</span>
-            <span>Eşarj DC: <strong className="text-orange-700 font-mono">13.50 ₺/kWh</strong></span>
+            <span>ZES DC / HPC: <strong className="text-slate-800 font-mono">12.99 – 16.49 ₺/kWh</strong></span>
           </div>
 
           <div className="hidden md:flex items-center gap-3 text-[11px] text-slate-500">
