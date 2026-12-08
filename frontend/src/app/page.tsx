@@ -731,7 +731,7 @@ export default function Home() {
       <div className="border-b border-slate-200 bg-white px-3.5 py-3.5 sm:px-6 sm:py-5 shadow-xs">
         <div className="mx-auto flex max-w-7xl flex-col lg:flex-row items-center justify-between gap-3.5 lg:gap-5">
           {/* Logo & Slogan */}
-          <div className="flex w-full lg:w-auto items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 cursor-pointer" onClick={() => setActiveTab('tum')}>
+          <div className="flex w-full items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 cursor-pointer" onClick={() => setActiveTab('tum')}>
             <div className="flex h-10 w-10 sm:h-13 sm:w-13 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-gradient-to-tr from-cyan-600 via-sky-600 to-blue-700 text-white shadow-md shadow-cyan-600/20">
               <Zap className="h-5 w-5 sm:h-8 sm:w-8 fill-current" />
             </div>
@@ -747,30 +747,6 @@ export default function Home() {
                 SÜRÜCÜNÜN EV REHBERİ
               </p>
             </div>
-          </div>
-
-          {/* Right Banner Leaderboard (Otopark style automotive sponsor ad) */}
-          <div className="w-full lg:w-[680px] lg:h-[80px] rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 via-white to-cyan-50/50 p-3 sm:px-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-4 shadow-xs relative overflow-hidden group">
-            <div className="flex items-center gap-3 z-10 min-w-0">
-              <div className="rounded-xl bg-slate-900 text-white px-2.5 py-2 font-black text-[11px] sm:text-xs font-mono shadow-sm shrink-0 text-center leading-tight">
-                TOGG T10X
-              </div>
-              <div className="min-w-0">
-                <div className="text-[11px] sm:text-xs font-extrabold text-slate-900 leading-snug">
-                  <span className="text-cyan-700">Uzun Menzilli Yerli Akıllı Cihaz:</span> 523 km WLTP
-                </div>
-                <div className="text-[10px] sm:text-[11px] text-slate-500 mt-0.5 leading-snug">
-                  Trugo 180 kW+ HPC istasyonlarında %20&apos;den %80&apos;e 28 dakikada şarj
-                </div>
-              </div>
-            </div>
-            <a
-              href="#hesaplayici"
-              onClick={() => navigateToSection('hesaplayici', 'hesaplayici')}
-              className="z-10 rounded-xl bg-slate-900 hover:bg-cyan-700 px-3.5 py-2 text-xs font-bold text-white shadow-sm whitespace-nowrap text-center transition-colors shrink-0"
-            >
-              Hemen Hesapla →
-            </a>
           </div>
         </div>
       </div>
@@ -870,9 +846,9 @@ export default function Home() {
             </a>
           </div>
 
-          {/* Right Nav: Search Input + User Login */}
-          <div className="flex items-center gap-2 sm:gap-3 py-1.5 shrink-0">
-            <div className="relative hidden md:block">
+          {/* Right Nav: Search Input */}
+          <div className="hidden md:flex items-center gap-3 py-1.5 shrink-0">
+            <div className="relative">
               <input
                 type="text"
                 placeholder="Araç veya marka ara..."
@@ -894,16 +870,6 @@ export default function Home() {
                 <Search className="h-3.5 w-3.5" />
               </a>
             </div>
-
-            <button
-              type="button"
-              onClick={() => setIsGarageOpen(true)}
-              className="flex items-center gap-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 px-2.5 sm:px-3 py-1.5 text-xs font-bold text-white transition-colors border border-cyan-500 shadow-2xs cursor-pointer whitespace-nowrap shrink-0"
-            >
-              <User className="h-3.5 w-3.5 text-white shrink-0" />
-              <span className="sm:hidden">Aracım</span>
-              <span className="hidden sm:inline">Aracım • {selectedVehicle.model}</span>
-            </button>
           </div>
         </div>
       </nav>
@@ -1194,19 +1160,11 @@ export default function Home() {
                     </div>
                   </div>
 
-                  <div className="mt-4 space-y-2">
+                  <div className="mt-4">
                     <div className="rounded-lg bg-emerald-50 p-2.5 border border-emerald-200 text-[11px] text-emerald-800 flex items-center justify-between">
                       <span>Benzinli araca göre net kazanç:</span>
                       <strong className="font-mono text-emerald-800 font-black">+{savingsDeltaTl.toLocaleString('tr-TR')} ₺</strong>
                     </div>
-                    <button
-                      type="button"
-                      onClick={addCurrentChargeToLogbook}
-                      className="w-full rounded-xl bg-slate-900 hover:bg-cyan-700 py-2.5 px-4 text-xs font-bold text-white transition-colors flex items-center justify-center gap-1.5 shadow-2xs cursor-pointer"
-                    >
-                      <BatteryCharging className="h-4 w-4 text-cyan-400" />
-                      <span>Bu Dolumu &ldquo;Aracım&rdquo; Şarj Defterine Kaydet</span>
-                    </button>
                   </div>
                 </div>
               </div>
