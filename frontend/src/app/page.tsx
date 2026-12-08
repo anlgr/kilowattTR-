@@ -1989,48 +1989,6 @@ export default function Home() {
 
               {/* 4 Social Counter Tiles */}
               <div className="grid grid-cols-2 gap-3">
-                {/* Facebook */}
-                <a
-                  href="https://facebook.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-[#1877F2] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black">f</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black font-mono">64.147</div>
-                    <div className="text-[10px] opacity-80">Takipçi</div>
-                  </div>
-                </a>
-
-                {/* X / Twitter */}
-                <a
-                  href="https://x.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-[#000000] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black">𝕏</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black font-mono">48.920</div>
-                    <div className="text-[10px] opacity-80">Takipçi</div>
-                  </div>
-                </a>
-
-                {/* YouTube */}
-                <a
-                  href="https://youtube.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-[#FF0000] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black">▶</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black font-mono">558k</div>
-                    <div className="text-[10px] opacity-80">Abone</div>
-                  </div>
-                </a>
-
                 {/* Instagram */}
                 <a
                   href="https://www.instagram.com/kilowatt_gunlugu/"
@@ -2042,6 +2000,48 @@ export default function Home() {
                   <div className="mt-2">
                     <div className="text-xs font-black truncate">@kilowatt_gunlugu</div>
                     <div className="text-[10px] opacity-85">Instagram&apos;da Takip Et</div>
+                  </div>
+                </a>
+
+                {/* TikTok */}
+                <a
+                  href="https://www.tiktok.com/@kilowattgunlugu"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-xl bg-[#010101] border border-[#25F4EE]/40 p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
+                >
+                  <div className="text-sm font-black text-[#25F4EE]">♪ <span className="text-[#FE2C55] text-xs">TikTok</span></div>
+                  <div className="mt-2">
+                    <div className="text-xs font-black truncate">@kilowattgunlugu</div>
+                    <div className="text-[10px] opacity-85">TikTok&apos;ta Takip Et</div>
+                  </div>
+                </a>
+
+                {/* YouTube */}
+                <a
+                  href="https://www.youtube.com/@kilowattgunlugu"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-xl bg-[#FF0000] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
+                >
+                  <div className="text-sm font-black">▶</div>
+                  <div className="mt-2">
+                    <div className="text-xs font-black truncate">Kilowatt Günlüğü</div>
+                    <div className="text-[10px] opacity-85">YouTube Kanalı</div>
+                  </div>
+                </a>
+
+                {/* X / Twitter */}
+                <a
+                  href="https://x.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-xl bg-slate-900 p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
+                >
+                  <div className="text-sm font-black">𝕏</div>
+                  <div className="mt-2">
+                    <div className="text-xs font-black truncate">Kilowatt Günlüğü</div>
+                    <div className="text-[10px] opacity-85">EV Gündem</div>
                   </div>
                 </a>
               </div>
