@@ -726,7 +726,7 @@ export default function Home() {
   };
 
   return (
-    <div id="ana-sayfa" className="min-h-screen bg-[#f5f6f8] text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
+    <div id="ana-sayfa" className="min-h-screen bg-transparent text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
       {/* 1. TOP MICRO TICKER */}
       <div className="border-b border-slate-200 bg-white px-4 py-1.5 text-xs text-slate-500">
         <div className="mx-auto flex max-w-7xl items-center justify-between">

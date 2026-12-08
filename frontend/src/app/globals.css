@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f5f6f8;
+  --background: #e6f4fc;
   --foreground: #0f172a;
 }
 
@@ -10,7 +10,12 @@ html {
 }
 
 body {
-  background-color: #f5f6f8;
+  background-color: #e6f4fc;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(6, 182, 212, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 88% 6%, rgba(14, 165, 233, 0.16) 0%, transparent 42%),
+    linear-gradient(180deg, #dff3fe 0%, #ecfeff 48%, #e1f1fd 100%);
+  background-attachment: fixed;
   color: #0f172a;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -18,20 +23,20 @@ body {
 /* Editorial Card & Shadows */
 .portal-card {
   background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #bae6fd;
+  box-shadow: 0 2px 6px 0 rgba(2, 132, 199, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
   border-radius: 1rem;
 }
 
 .portal-card:hover {
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 12px 28px -5px rgba(2, 132, 199, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
 }
 
 /* Custom range inputs */
 input[type="range"] {
   height: 6px;
   border-radius: 9999px;
-  background: #e2e8f0;
+  background: #cbd5e1;
 }
 
 /* Scrollbars */
@@ -40,12 +45,12 @@ input[type="range"] {
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #e0f2fe;
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #7dd3fc;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #0284c7;
 }
