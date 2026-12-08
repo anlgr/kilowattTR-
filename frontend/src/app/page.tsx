@@ -987,7 +987,6 @@ export default function Home() {
                   </h2>
                 </div>
                 <div className="text-right text-xs text-slate-500 hidden sm:block">
-                  <div>Kaynak: <strong className="text-slate-800 font-mono">sarj_tarifeleri.json</strong></div>
                   <div className="text-emerald-700 font-bold">● Güncel Fiyatlar</div>
                 </div>
               </div>
@@ -2493,8 +2492,6 @@ export default function Home() {
                 <ShieldCheck className="h-4 w-4 text-emerald-600" />
                 EPDK Lisanslı Şarj Operatörleri Doğrulaması
               </span>
-              <span className="text-slate-300">•</span>
-              <span>Canlı Tarife Verisi: <code className="text-cyan-800 font-mono">sarj_tarifeleri.json</code></span>
             </div>
           </div>
         </div>
