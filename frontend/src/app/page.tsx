@@ -2017,32 +2017,21 @@ export default function Home() {
                   </div>
                 </a>
 
-                {/* YouTube */}
+                {/* YouTube (Full width bottom tile) */}
                 <a
                   href="https://www.youtube.com/@kilowattgunlugu"
                   target="_blank"
                   rel="noreferrer"
-                  className="rounded-xl bg-[#FF0000] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
+                  className="col-span-2 rounded-xl bg-[#FF0000] p-3 px-4 text-white flex items-center justify-between hover:opacity-90 transition-opacity shadow-xs"
                 >
-                  <div className="text-sm font-black">▶</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black truncate">Kilowatt Günlüğü</div>
-                    <div className="text-[10px] opacity-85">YouTube Kanalı</div>
+                  <div className="flex items-center gap-2.5">
+                    <span className="text-base font-black">▶</span>
+                    <div>
+                      <div className="text-xs font-black">Kilowatt Günlüğü</div>
+                      <div className="text-[10px] opacity-85">YouTube Kanalımıza Abone Ol</div>
+                    </div>
                   </div>
-                </a>
-
-                {/* X / Twitter */}
-                <a
-                  href="https://x.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-slate-900 p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black">𝕏</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black truncate">Kilowatt Günlüğü</div>
-                    <div className="text-[10px] opacity-85">EV Gündem</div>
-                  </div>
+                  <ExternalLink className="h-3.5 w-3.5 opacity-80" />
                 </a>
               </div>
             </div>
