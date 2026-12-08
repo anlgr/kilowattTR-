@@ -541,14 +541,17 @@ export default function Home() {
   const selectedVehicle = vehicles.find((v) => v.id === selectedVehicleId) || vehicles[0];
   const selectedOperator = allOperators.find((op) => op.id === selectedOperatorId) || allOperators[1];
 
-  // Price computation
-  let baseUnitPrice = selectedOperator.dc_180kw_plus_rate_tl;
-  let chargerPowerKw = Math.min(180, selectedVehicle.max_dc_charging_power_kw);
+  // Price & Power computation (Ev şarjı seçildiyse otomatik AC 11kW Wallbox kullan)
+  const isHomeOperator = selectedOperator.id.startsWith('home');
+  let baseUnitPrice = isHomeOperator ? selectedOperator.ac_rate_tl : selectedOperator.dc_180kw_plus_rate_tl;
+  let chargerPowerKw = isHomeOperator
+    ? selectedVehicle.max_ac_charging_power_kw
+    : Math.min(180, selectedVehicle.max_dc_charging_power_kw);
 
-  if (socketPowerType === 'ac') {
+  if (!isHomeOperator && socketPowerType === 'ac') {
     baseUnitPrice = selectedOperator.ac_rate_tl;
     chargerPowerKw = selectedVehicle.max_ac_charging_power_kw;
-  } else if (socketPowerType === 'dc_60') {
+  } else if (!isHomeOperator && socketPowerType === 'dc_60') {
     baseUnitPrice = selectedOperator.dc_60kw_rate_tl;
     chargerPowerKw = Math.min(60, selectedVehicle.max_dc_charging_power_kw);
   }
@@ -558,20 +561,26 @@ export default function Home() {
   }
   baseUnitPrice = Math.round(baseUnitPrice * 100) / 100;
 
-  // Added energy & metrics
+  // Added energy & metrics (Aralık 2026 İstanbul güncel benzin: 72.70 ₺/L)
+  const GAS_PRICE_TL = 72.70;
   const socDelta = Math.max(0, (targetSoc - startSoc) / 100);
   const netBatteryKwh = selectedVehicle.battery_net_kwh;
   const rawKwh = socDelta * netBatteryKwh;
-  const efficiency = socketPowerType === 'ac' ? 0.90 : 0.93;
+  const efficiency = isHomeOperator || socketPowerType === 'ac' ? 0.90 : 0.93;
   const billedEnergyKwh = Math.round((rawKwh / efficiency) * 10) / 10;
   const totalCostTl = Math.round(billedEnergyKwh * baseUnitPrice);
   const addedRangeKm = Math.round((rawKwh / selectedVehicle.avg_consumption_kwh_100km) * 100);
   const costPerKmTl = Math.round((totalCostTl / Math.max(1, addedRangeKm)) * 100) / 100;
+  const powerFactor = isHomeOperator || socketPowerType === 'ac' ? 0.94 : 0.72;
   const estMinutes = Math.max(
-    12,
-    Math.round((rawKwh / (chargerPowerKw * 0.72)) * 60)
+    2,
+    Math.round((rawKwh / (Math.max(3.7, chargerPowerKw) * powerFactor)) * 60)
   );
-  const equivalentGasCostTl = Math.round((addedRangeKm / 100) * 7.5 * 43.50);
+  const estDurationText =
+    estMinutes >= 60
+      ? `~${Math.floor(estMinutes / 60)} sa ${estMinutes % 60} dk`
+      : `~${estMinutes} dk`;
+  const equivalentGasCostTl = Math.round((addedRangeKm / 100) * 7.5 * GAS_PRICE_TL);
   const savingsDeltaTl = Math.max(0, equivalentGasCostTl - totalCostTl);
 
   // Highway Route Planner Computation
@@ -591,9 +600,17 @@ export default function Home() {
   const totalRouteEnergyKwh = Math.round((routeDistanceKm / 100) * effectiveRouteConsumption * 10) / 10;
 
   // Simulate highway stops (keeping minimum 15% safety buffer, charging up to 80% at DC HPC stops)
+  const highwayOperator = selectedOperator.id.startsWith('home')
+    ? allOperators.find((op) => op.id === 'trugo') || allOperators[0]
+    : selectedOperator;
+
   const routeSimulation = (() => {
     const netKwh = selectedVehicle.battery_net_kwh;
-    const hpcUnitPrice = selectedOperator.dc_180kw_plus_rate_tl * (applyDiscount && selectedOperator.member_discount_percent > 0 ? 1 - selectedOperator.member_discount_percent / 100 : 1);
+    const hpcUnitPrice =
+      highwayOperator.dc_180kw_plus_rate_tl *
+      (applyDiscount && highwayOperator.member_discount_percent > 0
+        ? 1 - highwayOperator.member_discount_percent / 100
+        : 1);
     const avgDcPowerKw = Math.min(180, selectedVehicle.max_dc_charging_power_kw) * 0.74;
 
     let currentSoc = departureSoc;
@@ -673,7 +690,7 @@ export default function Home() {
     const totalStopCostTl = stops.reduce((acc, s) => acc + s.costTl, 0);
     const drivingHours = Math.floor(routeDistanceKm / cruiseSpeed);
     const drivingMins = Math.round(((routeDistanceKm / cruiseSpeed) - drivingHours) * 60);
-    const gasRouteCostTl = Math.round((routeDistanceKm / 100) * 7.4 * 43.50);
+    const gasRouteCostTl = Math.round((routeDistanceKm / 100) * 7.4 * GAS_PRICE_TL);
 
     return {
       stops,
@@ -1162,7 +1179,7 @@ export default function Home() {
                       </div>
                       <div className="rounded-lg bg-white p-2.5 border border-slate-200 shadow-2xs">
                         <span className="text-slate-500 block text-[10px]">Tahmini Süre</span>
-                        <span className="font-mono font-bold text-slate-900 text-sm">~{estMinutes} dk</span>
+                        <span className="font-mono font-bold text-slate-900 text-sm">{estDurationText}</span>
                       </div>
                     </div>
                   </div>
@@ -1425,7 +1442,7 @@ export default function Home() {
               <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-3">
                 <div className="flex items-center justify-between text-xs font-bold text-slate-800">
                   <span>Adım Adım Otoyol Şarj Planı ({activeCorridor.origin} → {activeCorridor.destination})</span>
-                  <span className="text-[11px] text-slate-500 font-normal">Operatör: {selectedOperator.short_name} HPC</span>
+                  <span className="text-[11px] text-slate-500 font-normal">Otoyol Operatörü: {highwayOperator.short_name} HPC</span>
                 </div>
 
                 <div className="space-y-2.5">
@@ -2106,16 +2123,16 @@ export default function Home() {
             {/* 4. AKARYAKIT VS ELEKTRİK BİLGİ KUTUSU */}
             <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-xs space-y-1.5">
               <span className="text-[10px] font-bold text-emerald-800 uppercase tracking-widest block">
-                100 KM YOL MALİYETİ
+                100 KM YOL MALİYETİ (ARALIK 2026)
               </span>
               <div className="text-lg font-black text-slate-900">
-                Evde Şarj: <span className="text-emerald-700 font-mono">~28 ₺</span>
+                Evde Gece Şarjı: <span className="text-emerald-700 font-mono">~59 ₺</span>
               </div>
               <div className="text-xs text-slate-600">
-                Benzinli (7.5L @ 43.50 ₺): <strong className="text-slate-800 font-mono">~326 ₺</strong>
+                Benzinli (7.5L @ 72.70 ₺): <strong className="text-slate-800 font-mono">~545 ₺</strong>
               </div>
               <div className="text-[11px] text-slate-600 pt-1">
-                Elektrikli araç evden şarj edildiğinde <strong className="text-emerald-900">10 kattan fazla</strong> yakıt tasarrufu sağlar.
+                Elektrikli araç evden gece tarifesiyle şarj edildiğinde <strong className="text-emerald-900">9 kattan fazla</strong> yakıt tasarrufu sağlar.
               </div>
             </div>
           </div>
