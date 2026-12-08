@@ -1,6 +1,8 @@
-# ⚡ KilowattTR - EV & Mobilite Veri Merkezi
+# ⚡ Kilowatt Günlüğü — Türkiye Elektrikli Araç & Şarj Veri Merkezi
 
-Türkiye'deki elektrikli araçların (EV) gerçek dünya menzil verilerini, şarj ağlarının (ZES, Trugo, Eşarj, Voltrun, Astor) güncel kWh tarifelerini, akıllı dolum maliyeti ve yakıt tasarrufu simülatörlerini sunan modern web platformu.
+🌐 **Canlı Web Sitesi:** [Kilowatt Günlüğü — https://www.kilowattgunlugu.com.tr](https://www.kilowattgunlugu.com.tr)
+
+**Kilowatt Günlüğü**, Türkiye'deki elektrikli araçların (Togg T10X, Togg T10F, Tesla Model Y, BYD, Hyundai Ioniq, Kia EV6, Volvo EX30) gerçek dünya menzil verilerini, şarj ağlarının (ZES, Trugo, Eşarj, Astor Şarj) güncel kWh tarifelerini, 81 il uzun yol şarj rota planlayıcısını ve akıllı maliyet hesaplayıcılarını sunan modern web platformudur.
 
 ---
 

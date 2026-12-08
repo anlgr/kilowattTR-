@@ -764,7 +764,7 @@ export default function Home() {
             </div>
             <div>
               <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 font-mono flex items-center">
-                KILOWATT<span className="text-cyan-600">GÜNLÜĞÜ</span>
+                KILOWATT <span className="text-cyan-600 ml-1">GÜNLÜĞÜ</span>
                 <span className="ml-2 rounded-md bg-cyan-50 px-2 py-0.5 text-xs font-bold text-cyan-700 border border-cyan-200 font-sans">
                   .COM.TR
                 </span>
@@ -2537,8 +2537,8 @@ export default function Home() {
                 <Zap className="h-5 w-5 fill-current" />
               </div>
               <div>
-                <span className="font-extrabold text-slate-900 font-mono text-base">KILOWATT<span className="text-cyan-700">GÜNLÜĞÜ</span></span>
-                <p className="text-[11px] text-slate-400">© 2026 KilowattGünlüğü • Türkiye Elektrikli Araç & Şarj Portalı. Tüm hakları saklıdır.</p>
+                <span className="font-extrabold text-slate-900 font-mono text-base">KILOWATT <span className="text-cyan-700">GÜNLÜĞÜ</span></span>
+                <p className="text-[11px] text-slate-400">© 2026 Kilowatt Günlüğü (kilowattgunlugu.com.tr) • Türkiye Elektrikli Araç & Şarj Portalı. Tüm hakları saklıdır.</p>
               </div>
             </div>
 
