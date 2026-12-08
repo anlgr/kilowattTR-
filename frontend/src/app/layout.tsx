@@ -64,6 +64,7 @@ export default function RootLayout({
       name: "Kilowatt Günlüğü",
       alternateName: ["KilowattGünlüğü", "kilowattgunlugu", "kilowattgunlugu.com.tr"],
       url: "https://www.kilowattgunlugu.com.tr",
+      sameAs: ["https://www.instagram.com/kilowatt_gunlugu/"],
       description:
         "Kilowatt Günlüğü: Türkiye'deki elektrikli araçların gerçek menzil verileri, ZES, Trugo, Eşarj, Astor güncel kWh tarifeleri ve 81 il uzun yol şarj rota planlayıcısı.",
       inLanguage: "tr-TR",

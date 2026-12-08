@@ -2033,15 +2033,15 @@ export default function Home() {
 
                 {/* Instagram */}
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/kilowatt_gunlugu/"
                   target="_blank"
                   rel="noreferrer"
                   className="rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
                 >
                   <div className="text-sm font-black">📷</div>
                   <div className="mt-2">
-                    <div className="text-xs font-black font-mono">135k</div>
-                    <div className="text-[10px] opacity-80">Takipçi</div>
+                    <div className="text-xs font-black truncate">@kilowatt_gunlugu</div>
+                    <div className="text-[10px] opacity-85">Instagram&apos;da Takip Et</div>
                   </div>
                 </a>
               </div>
