@@ -727,34 +727,7 @@ export default function Home() {
 
   return (
     <div id="ana-sayfa" className="min-h-screen bg-transparent text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
-      {/* 1. TOP MICRO TICKER */}
-      <div className="border-b border-slate-200 bg-white px-4 py-1.5 text-xs text-slate-500">
-        <div className="mx-auto flex max-w-7xl items-center justify-between">
-          <div className="flex items-center gap-4 overflow-x-auto whitespace-nowrap">
-            <span className="flex items-center gap-1.5 text-cyan-700 font-bold">
-              <Radio className="h-3.5 w-3.5 animate-pulse text-cyan-600" /> CANLI PİYASA
-            </span>
-            <span className="text-slate-300">|</span>
-            <span>EPDK Ev Gece: <strong className="text-emerald-700 font-mono">3.26 ₺/kWh</strong></span>
-            <span className="text-slate-300">|</span>
-            <span>Astor DC: <strong className="text-rose-700 font-mono">13.99 ₺/kWh</strong></span>
-            <span className="text-slate-300">|</span>
-            <span>Trugo HPC: <strong className="text-slate-800 font-mono">14.98 ₺/kWh</strong></span>
-            <span className="text-slate-300">|</span>
-            <span>Eşarj DC: <strong className="text-orange-700 font-mono">14.90 ₺/kWh</strong></span>
-            <span className="text-slate-300">|</span>
-            <span>ZES DC / HPC: <strong className="text-slate-800 font-mono">12.99 – 16.49 ₺/kWh</strong></span>
-          </div>
-
-          <div className="hidden md:flex items-center gap-3 text-[11px] text-slate-500">
-            <span>21 Kasım 2026</span>
-            <span className="text-slate-300">•</span>
-            <span className="text-emerald-600 font-semibold">sarj_tarifeleri.json Aktif</span>
-          </div>
-        </div>
-      </div>
-
-      {/* 2. PURE WHITE HEADER (OTOPARK.COM STYLE) */}
+      {/* 1. PURE WHITE HEADER (OTOPARK.COM STYLE) */}
       <div className="border-b border-slate-200 bg-white px-4 py-5 sm:px-6 shadow-xs">
         <div className="mx-auto flex max-w-7xl flex-col lg:flex-row items-center justify-between gap-5">
           {/* Logo & Slogan */}
