@@ -26,3 +26,6 @@ Thumbs.db
 .env
 .env.local
 .env.*.local
+
+# Generated Short/Reels MP4 outputs
+video_uretim/ciktilar/
