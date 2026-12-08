@@ -154,11 +154,17 @@ def fetch_live_rss_articles() -> List[Dict[str, Any]]:
 
                 if filter_ev:
                     ev_keywords = [
-                        "elektrikli", "togg", "t10x", "t10f", "tesla", "byd", "şarj",
-                        "trugo", "zes", "eşarj", "astor", "batarya", "hibrit", "menzil",
-                        "ioniq", "volvo ex", "mg4", "chery", "skywell", "elektromobilite",
+                        "elektrikli otomobil", "elektrikli araç", "elektrikli suv", "togg", "t10x", "t10f",
+                        "tesla", "byd", "şarj istasyonu", "trugo", "zes", "eşarj", "astor", "hibrit",
+                        "ioniq", "volvo ex", "mg4", "chery", "skywell", "elektromobilite", "elektrikli",
+                    ]
+                    non_auto_blacklist = [
+                        "süpürge", "emiş gücü", "ev temizliğ", "arçelik", "dyson", "telefon", "iphone",
+                        "galaxy", "kulaklık", "akıllı saat", "powerbank", "laptop", "tablet", "diş fırçası",
                     ]
                     combined = f"{title} {desc}".lower()
+                    if any(b in combined for b in non_auto_blacklist):
+                        continue
                     if not any(k in combined for k in ev_keywords):
                         continue
 
