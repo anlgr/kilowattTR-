@@ -726,47 +726,48 @@ export default function Home() {
   };
 
   return (
-    <div id="ana-sayfa" className="min-h-screen bg-transparent text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
+    <div id="ana-sayfa" className="min-h-screen w-full overflow-x-clip bg-transparent text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
       {/* 1. PURE WHITE HEADER (OTOPARK.COM STYLE) */}
-      <div className="border-b border-slate-200 bg-white px-4 py-5 sm:px-6 shadow-xs">
-        <div className="mx-auto flex max-w-7xl flex-col lg:flex-row items-center justify-between gap-5">
+      <div className="border-b border-slate-200 bg-white px-3.5 py-3.5 sm:px-6 sm:py-5 shadow-xs">
+        <div className="mx-auto flex max-w-7xl flex-col lg:flex-row items-center justify-between gap-3.5 lg:gap-5">
           {/* Logo & Slogan */}
-          <div className="flex items-center gap-3.5 cursor-pointer" onClick={() => setActiveTab('tum')}>
-            <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-tr from-cyan-600 via-sky-600 to-blue-700 text-white shadow-md shadow-cyan-600/20">
-              <Zap className="h-8 w-8 fill-current" />
+          <div className="flex w-full lg:w-auto items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 cursor-pointer" onClick={() => setActiveTab('tum')}>
+            <div className="flex h-10 w-10 sm:h-13 sm:w-13 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-gradient-to-tr from-cyan-600 via-sky-600 to-blue-700 text-white shadow-md shadow-cyan-600/20">
+              <Zap className="h-5 w-5 sm:h-8 sm:w-8 fill-current" />
             </div>
-            <div>
-              <div className="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 font-mono flex items-center">
-                KİLOWATT <span className="text-cyan-600 ml-1">GÜNLÜĞÜ</span>
-                <span className="ml-2 rounded-md bg-cyan-50 px-2 py-0.5 text-xs font-bold text-cyan-700 border border-cyan-200 font-sans">
+            <div className="min-w-0">
+              <div className="text-[17px] sm:text-3xl font-black tracking-tight text-slate-900 font-mono flex items-center flex-wrap leading-none">
+                <span>KİLOWATT</span>
+                <span className="text-cyan-600 ml-1">GÜNLÜĞÜ</span>
+                <span className="ml-1.5 sm:ml-2 rounded-md bg-cyan-50 px-1.5 sm:px-2 py-0.5 text-[9px] sm:text-xs font-bold text-cyan-700 border border-cyan-200 font-sans">
                   .COM.TR
                 </span>
               </div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-slate-400 mt-0.5">
-                S Ü R Ü C Ü N Ü N &nbsp; E V &nbsp; R E H B E R İ
+              <p className="text-[9px] sm:text-[11px] font-bold uppercase tracking-[0.14em] sm:tracking-[0.25em] text-slate-400 mt-1">
+                SÜRÜCÜNÜN EV REHBERİ
               </p>
             </div>
           </div>
 
           {/* Right Banner Leaderboard (Otopark style automotive sponsor ad) */}
-          <div className="w-full lg:w-[680px] h-[80px] rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 via-white to-cyan-50/50 p-3 px-5 flex items-center justify-between shadow-xs relative overflow-hidden group">
-            <div className="flex items-center gap-4 z-10">
-              <div className="rounded-xl bg-slate-900 text-white px-3 py-2 font-black text-xs font-mono shadow-sm">
+          <div className="w-full lg:w-[680px] lg:h-[80px] rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 via-white to-cyan-50/50 p-3 sm:px-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-4 shadow-xs relative overflow-hidden group">
+            <div className="flex items-center gap-3 z-10 min-w-0">
+              <div className="rounded-xl bg-slate-900 text-white px-2.5 py-2 font-black text-[11px] sm:text-xs font-mono shadow-sm shrink-0 text-center leading-tight">
                 TOGG T10X
               </div>
-              <div>
-                <div className="text-xs font-extrabold text-slate-900 flex items-center gap-1.5">
+              <div className="min-w-0">
+                <div className="text-[11px] sm:text-xs font-extrabold text-slate-900 leading-snug">
                   <span className="text-cyan-700">Uzun Menzilli Yerli Akıllı Cihaz:</span> 523 km WLTP
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5">
-                  Trugo 180 kW+ HPC istasyonlarında %20'den %80'e 28 dakikada şarj
+                <div className="text-[10px] sm:text-[11px] text-slate-500 mt-0.5 leading-snug">
+                  Trugo 180 kW+ HPC istasyonlarında %20&apos;den %80&apos;e 28 dakikada şarj
                 </div>
               </div>
             </div>
             <a
               href="#hesaplayici"
-              onClick={() => setActiveTab('hesaplayici')}
-              className="z-10 rounded-xl bg-slate-900 hover:bg-cyan-700 px-4 py-2 text-xs font-bold text-white shadow-sm whitespace-nowrap transition-colors"
+              onClick={() => navigateToSection('hesaplayici', 'hesaplayici')}
+              className="z-10 rounded-xl bg-slate-900 hover:bg-cyan-700 px-3.5 py-2 text-xs font-bold text-white shadow-sm whitespace-nowrap text-center transition-colors shrink-0"
             >
               Hemen Hesapla →
             </a>
@@ -776,9 +777,9 @@ export default function Home() {
 
       {/* 3. SLEEK DARK HORIZONTAL NAVIGATION BAR (OTOPARK.COM STYLE) */}
       <nav className="sticky top-0 z-50 bg-[#1e232d] text-white shadow-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6">
-          {/* Main Links (Native Anchor + Smooth Scroll) */}
-          <div className="flex items-center space-x-1 sm:space-x-1 py-1 overflow-x-auto">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 sm:px-6">
+          {/* Main Links (Native Anchor + Smooth Scroll, Clean Mobile Swipe) */}
+          <div className="flex flex-1 min-w-0 items-center space-x-1 py-2 overflow-x-auto no-scrollbar">
             <a
               href="#ana-sayfa"
               onClick={() => navigateToSection('tum', 'ana-sayfa')}
@@ -870,7 +871,7 @@ export default function Home() {
           </div>
 
           {/* Right Nav: Search Input + User Login */}
-          <div className="flex items-center gap-3 py-1.5">
+          <div className="flex items-center gap-2 sm:gap-3 py-1.5 shrink-0">
             <div className="relative hidden md:block">
               <input
                 type="text"
@@ -897,22 +898,23 @@ export default function Home() {
             <button
               type="button"
               onClick={() => setIsGarageOpen(true)}
-              className="flex items-center gap-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 px-3 py-1.5 text-xs font-bold text-white transition-colors border border-cyan-500 shadow-2xs cursor-pointer"
+              className="flex items-center gap-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 px-2.5 sm:px-3 py-1.5 text-xs font-bold text-white transition-colors border border-cyan-500 shadow-2xs cursor-pointer whitespace-nowrap shrink-0"
             >
-              <User className="h-3.5 w-3.5 text-white" />
-              <span>Aracım • {selectedVehicle.model}</span>
+              <User className="h-3.5 w-3.5 text-white shrink-0" />
+              <span className="sm:hidden">Aracım</span>
+              <span className="hidden sm:inline">Aracım • {selectedVehicle.model}</span>
             </button>
           </div>
         </div>
       </nav>
 
       {/* 4. MAIN EDITORIAL CONTENT (2/3 CONTENT + 1/3 SIDEBAR) */}
-      <main className="mx-auto w-full max-w-7xl px-4 py-7 sm:px-6 flex-1">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+      <main className="mx-auto w-full max-w-7xl px-3.5 py-5 sm:px-6 sm:py-7 flex-1">
+        <div className="grid grid-cols-1 gap-6 lg:gap-8 lg:grid-cols-12">
           {/* ======================================================== */}
           {/* LEFT 8 COLUMNS: HERO SLIDER, CALCULATOR & MAIN CONTENT   */}
           {/* ======================================================== */}
-          <div className="lg:col-span-8 space-y-7">
+          <div className="lg:col-span-8 space-y-5 sm:space-y-7 min-w-0">
             {/* FEATURED EDITORIAL HERO SLIDER */}
             <div className="relative h-[360px] sm:h-[400px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-md group">
               <img
