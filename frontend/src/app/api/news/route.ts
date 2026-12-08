@@ -28,6 +28,31 @@ const RSS_SOURCES = [
     url: 'https://tr.motor1.com/rss/news/all/',
     filterEv: true,
   },
+  {
+    name: 'Webtekno',
+    url: 'https://www.webtekno.com/rss.xml',
+    filterEv: true,
+  },
+  {
+    name: 'DonanımHaber',
+    url: 'https://www.donanimhaber.com/rss/tum/',
+    filterEv: true,
+  },
+  {
+    name: 'Otopark.com',
+    url: 'https://otopark.com/feed/',
+    filterEv: true,
+  },
+  {
+    name: 'Arabam.com',
+    url: 'https://www.arabam.com/blog/feed/',
+    filterEv: true,
+  },
+  {
+    name: 'Donanım Arşivi',
+    url: 'https://donanimarsivi.com/feed/',
+    filterEv: true,
+  },
 ];
 
 const UNIQUE_FALLBACK_IMAGES = [
@@ -192,7 +217,11 @@ export async function GET() {
         if (!title || title.length < 18) continue;
 
         if (filterEv) {
-          const evKeywords = ['elektrikli', 'togg', 'tesla', 'byd', 'şarj', 'batarya', 'ev ', 'hibrit', 'menzil'];
+          const evKeywords = [
+            'elektrikli', 'togg', 't10x', 't10f', 'tesla', 'byd', 'şarj',
+            'trugo', 'zes', 'eşarj', 'astor', 'batarya', 'hibrit', 'menzil',
+            'ioniq', 'volvo ex', 'mg4', 'chery', 'skywell', 'elektromobilite',
+          ];
           const combined = `${title} ${descClean}`.toLowerCase();
           if (!evKeywords.some((k) => combined.includes(k))) continue;
         }
@@ -244,7 +273,7 @@ export async function GET() {
     // Tarihe göre en yeniden en eskiye sırala
     rawItems.sort((a, b) => b.timestamp - a.timestamp);
 
-    const articles = rawItems.slice(0, 12).map((item, idx) => ({
+    const articles = rawItems.slice(0, 14).map((item, idx) => ({
       id: idx + 1,
       title: item.title,
       description: item.description,
@@ -264,13 +293,13 @@ export async function GET() {
 
       const payload = {
         metadata: {
-          source: 'ShiftDelete, LOG & Motor1 TR (Orijinal Görselli Canlı RSS)',
+          source: '8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)',
           is_live: true,
           updated_at: updatedStr,
           total_count: articles.length,
         },
         hero_slides: articles.slice(0, 4),
-        news_list: articles.slice(4, 10),
+        news_list: articles.slice(4, 12),
         all_articles: articles,
       };
 

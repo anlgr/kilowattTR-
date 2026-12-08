@@ -29,6 +29,11 @@ RSS_SOURCES = [
     ("LOG Dergisi", "https://www.log.com.tr/etiket/elektrikli-otomobil/feed/", False),
     ("LOG Dergisi", "https://www.log.com.tr/etiket/togg/feed/", False),
     ("Motor1 Türkiye", "https://tr.motor1.com/rss/news/all/", True),
+    ("Webtekno", "https://www.webtekno.com/rss.xml", True),
+    ("DonanımHaber", "https://www.donanimhaber.com/rss/tum/", True),
+    ("Otopark.com", "https://otopark.com/feed/", True),
+    ("Arabam.com", "https://www.arabam.com/blog/feed/", True),
+    ("Donanım Arşivi", "https://donanimarsivi.com/feed/", True),
 ]
 
 UNIQUE_FALLBACK_IMAGES = [
@@ -148,7 +153,11 @@ def fetch_live_rss_articles() -> List[Dict[str, Any]]:
                     continue
 
                 if filter_ev:
-                    ev_keywords = ["elektrikli", "togg", "tesla", "byd", "şarj", "batarya", "hibrit", "menzil"]
+                    ev_keywords = [
+                        "elektrikli", "togg", "t10x", "t10f", "tesla", "byd", "şarj",
+                        "trugo", "zes", "eşarj", "astor", "batarya", "hibrit", "menzil",
+                        "ioniq", "volvo ex", "mg4", "chery", "skywell", "elektromobilite",
+                    ]
                     combined = f"{title} {desc}".lower()
                     if not any(k in combined for k in ev_keywords):
                         continue
@@ -193,7 +202,7 @@ def fetch_live_rss_articles() -> List[Dict[str, Any]]:
     raw_items.sort(key=lambda x: x["timestamp"], reverse=True)
 
     articles = []
-    for idx, item in enumerate(raw_items[:12]):
+    for idx, item in enumerate(raw_items[:14]):
         articles.append({
             "id": idx + 1,
             "title": item["title"],
@@ -220,13 +229,13 @@ def run_news_scraper():
 
     payload = {
         "metadata": {
-            "source": "ShiftDelete, LOG & Motor1 TR (Orijinal Görselli Canlı RSS)",
+            "source": "8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)",
             "is_live": True,
             "updated_at": datetime.now().strftime("%d.%m.%Y %H:%M"),
             "total_count": len(articles),
         },
         "hero_slides": articles[:4],
-        "news_list": articles[4:10],
+        "news_list": articles[4:12],
         "all_articles": articles,
     }
 
