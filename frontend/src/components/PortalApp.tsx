@@ -471,7 +471,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
       name: "ZES (Zorlu Energy Solutions)",
       short_name: "ZES",
       logo_color: "#0099ff",
-      ac_rate_tl: 9.99,
+      ac_rate_tl: 10.99,
       dc_60kw_rate_tl: 12.99,
       dc_120kw_rate_tl: 13.99,
       dc_180kw_plus_rate_tl: 16.49,
@@ -481,7 +481,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
       supported_sockets: ["Type 2 (AC 22kW)", "CCS2 (DC Hızlı)", "CHAdeMO"],
       source_url: "https://zes.net/tarifeler",
       status: "verified",
-      updated_at: "Kasım 2026"
+      updated_at: "Aralık 2026"
     },
     {
       id: "trugo",

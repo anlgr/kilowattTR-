@@ -26,7 +26,7 @@ def scrape_zes():
         "name": "ZES (Zorlu Energy Solutions)",
         "short_name": "ZES",
         "logo_color": "#0099ff",
-        "ac_rate_tl": 9.99,
+        "ac_rate_tl": 10.99,
         "dc_60kw_rate_tl": 12.99,
         "dc_120kw_rate_tl": 13.99,
         "dc_180kw_plus_rate_tl": 16.49,
