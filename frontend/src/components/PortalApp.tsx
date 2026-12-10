@@ -764,9 +764,9 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
     <div id="ana-sayfa" className="min-h-screen w-full overflow-x-clip bg-transparent text-slate-800 flex flex-col justify-between selection:bg-[#0284c7] selection:text-white">
       {/* 1. PURE WHITE HEADER (OTOPARK.COM STYLE) */}
       <div className="border-b border-slate-200 bg-white px-3.5 py-3.5 sm:px-6 sm:py-5 shadow-xs">
-        <div className="mx-auto flex max-w-7xl flex-col lg:flex-row items-center justify-between gap-3.5 lg:gap-5">
+        <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-3 sm:gap-5">
           {/* Logo & Slogan */}
-          <Link href="/" className="flex w-full items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 cursor-pointer">
+          <Link href="/" className="flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3.5 cursor-pointer">
             <div className="flex h-10 w-10 sm:h-13 sm:w-13 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-gradient-to-tr from-cyan-600 via-sky-600 to-blue-700 text-white shadow-md shadow-cyan-600/20">
               <Zap className="h-5 w-5 sm:h-8 sm:w-8 fill-current" />
             </div>
@@ -783,6 +783,57 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
               </p>
             </div>
           </Link>
+
+          {/* Right Header: Bizi Takip Edin Sosyal Medya İkonları */}
+          <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+            <span className="text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-slate-400 mr-0.5">
+              Bizi Takip Edin
+            </span>
+
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/kilowatt_gunlugu/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram @kilowatt_gunlugu"
+              title="Instagram (@kilowatt_gunlugu)"
+              className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white shadow-xs hover:scale-105 hover:opacity-95 transition-all"
+            >
+              <svg className="h-4.5 w-4.5 sm:h-5 sm:w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </a>
+
+            {/* TikTok */}
+            <a
+              href="https://www.tiktok.com/@kilowattgunlugu"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="TikTok @kilowattgunlugu"
+              title="TikTok (@kilowattgunlugu)"
+              className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-xl bg-[#0f172a] text-white shadow-xs hover:scale-105 hover:bg-black transition-all"
+            >
+              <svg className="h-4.5 w-4.5 sm:h-5 sm:w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
+            </a>
+
+            {/* YouTube */}
+            <a
+              href="https://www.youtube.com/@kilowattgunlugu"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube Kilowatt Günlüğü"
+              title="YouTube (Kilowatt Günlüğü)"
+              className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-xl bg-[#FF0000] text-white shadow-xs hover:scale-105 hover:opacity-95 transition-all"
+            >
+              <svg className="h-4.5 w-4.5 sm:h-5 sm:w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -2294,65 +2345,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
           {/* RIGHT 4 COLUMNS: OTOPARK.COM EXACT SIDEBAR WIDGETS       */}
           {/* ======================================================== */}
           <div className="lg:col-span-4 space-y-6">
-            {/* 1. "BİZİ TAKİP EDİN!" (OTOPARK.COM STYLE 4 SOCIAL TILES) */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
-              <div className="border-b border-slate-200 pb-3 mb-4">
-                <h3 className="text-sm font-black text-slate-900 uppercase tracking-wider flex items-center justify-between">
-                  <span>Bizi Takip Edin!</span>
-                  <Share2 className="h-4 w-4 text-cyan-700" />
-                </h3>
-              </div>
-
-              {/* 4 Social Counter Tiles */}
-              <div className="grid grid-cols-2 gap-3">
-                {/* Instagram */}
-                <a
-                  href="https://www.instagram.com/kilowatt_gunlugu/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black">📷</div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black truncate">@kilowatt_gunlugu</div>
-                    <div className="text-[10px] opacity-85">Instagram&apos;da Takip Et</div>
-                  </div>
-                </a>
-
-                {/* TikTok */}
-                <a
-                  href="https://www.tiktok.com/@kilowattgunlugu"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-xl bg-[#010101] border border-[#25F4EE]/40 p-3 text-white flex flex-col justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="text-sm font-black text-[#25F4EE]">♪ <span className="text-[#FE2C55] text-xs">TikTok</span></div>
-                  <div className="mt-2">
-                    <div className="text-xs font-black truncate">@kilowattgunlugu</div>
-                    <div className="text-[10px] opacity-85">TikTok&apos;ta Takip Et</div>
-                  </div>
-                </a>
-
-                {/* YouTube (Full width bottom tile) */}
-                <a
-                  href="https://www.youtube.com/@kilowattgunlugu"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="col-span-2 rounded-xl bg-[#FF0000] p-3 px-4 text-white flex items-center justify-between hover:opacity-90 transition-opacity shadow-xs"
-                >
-                  <div className="flex items-center gap-2.5">
-                    <span className="text-base font-black">▶</span>
-                    <div>
-                      <div className="text-xs font-black">Kilowatt Günlüğü</div>
-                      <div className="text-[10px] opacity-85">YouTube Kanalımıza Abone Ol</div>
-                    </div>
-                  </div>
-                  <ExternalLink className="h-3.5 w-3.5 opacity-80" />
-                </a>
-              </div>
-            </div>
-
-            {/* 2. CANLI ŞARJ TARİFELERİ WIDGET */}
+            {/* 1. CANLI ŞARJ TARİFELERİ WIDGET */}
             <div id="tarifeler" className="scroll-mt-20 rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
               <div className="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
                 <h3 className="text-sm font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
