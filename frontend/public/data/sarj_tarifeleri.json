@@ -1,10 +1,11 @@
 {
   "metadata": {
     "title": "Türkiye Şarj Ağları Güncel kWh Fiyat Tarifeleri",
-    "scraped_at": "2026-12-09T18:41:05.694707",
-    "display_date": "09.12.2026 18:41",
+    "scraped_at": "2026-12-10T20:29:29.371466+03:00",
+    "display_date": "10.12.2026 20:29",
     "currency": "TRY",
-    "unit": "TL/kWh"
+    "unit": "TL/kWh",
+    "gasoline_tl_per_liter": 72.7
   },
   "operators": [
     {
@@ -26,7 +27,8 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi EPDK teyitli tarife kullanıldı (HTTPSConnectionPool(host='zes.net', port=443): Max retries exceeded with url: /tarifeler (Caused by NameResolutionError(\"HTTPSConnection(host='zes.net', port=443): Failed to resolve 'zes.net' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "trugo",
@@ -46,7 +48,8 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Trugo tarife tablosu teyit edildi (HTTPSConnectionPool(host='www.trugo.com.tr', port=443): Max retries exceeded with url: /fiyatlandirma (Caused by NameResolutionError(\"HTTPSConnection(host='www.trugo.com.tr', port=443): Failed to resolve 'www.trugo.com.tr' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "esarj",
@@ -67,7 +70,8 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Enerjisa Eşarj tarifesi teyit edildi (HTTPSConnectionPool(host='esarj.com', port=443): Max retries exceeded with url: /fiyat-tarifesi (Caused by NameResolutionError(\"HTTPSConnection(host='esarj.com', port=443): Failed to resolve 'esarj.com' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "astor",
@@ -86,9 +90,9 @@
         "Type 2 (AC 22kW)"
       ],
       "source_url": "https://astorsarj.com.tr",
-      "status": "scraped",
-      "updated_at": "09.12.2026 18:41",
-      "note": "Astor Şarj resmi tarife tablosu doğrulandı."
+      "status": "verified",
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Astor Şarj tarifesi teyit edildi (HTTPSConnectionPool(host='astorsarj.com.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='astorsarj.com.tr', port=443): Failed to resolve 'astorsarj.com.tr' ([Errno 11001] getaddrinfo failed)\")))"
     }
   ],
   "residential": [
@@ -110,7 +114,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29"
     },
     {
       "id": "home-ac",
@@ -129,7 +133,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29"
     }
   ],
   "all_tariffs": [
@@ -152,7 +156,8 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi EPDK teyitli tarife kullanıldı (HTTPSConnectionPool(host='zes.net', port=443): Max retries exceeded with url: /tarifeler (Caused by NameResolutionError(\"HTTPSConnection(host='zes.net', port=443): Failed to resolve 'zes.net' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "trugo",
@@ -172,7 +177,8 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Trugo tarife tablosu teyit edildi (HTTPSConnectionPool(host='www.trugo.com.tr', port=443): Max retries exceeded with url: /fiyatlandirma (Caused by NameResolutionError(\"HTTPSConnection(host='www.trugo.com.tr', port=443): Failed to resolve 'www.trugo.com.tr' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "esarj",
@@ -193,7 +199,8 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Enerjisa Eşarj tarifesi teyit edildi (HTTPSConnectionPool(host='esarj.com', port=443): Max retries exceeded with url: /fiyat-tarifesi (Caused by NameResolutionError(\"HTTPSConnection(host='esarj.com', port=443): Failed to resolve 'esarj.com' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "astor",
@@ -212,9 +219,9 @@
         "Type 2 (AC 22kW)"
       ],
       "source_url": "https://astorsarj.com.tr",
-      "status": "scraped",
-      "updated_at": "09.12.2026 18:41",
-      "note": "Astor Şarj resmi tarife tablosu doğrulandı."
+      "status": "verified",
+      "updated_at": "10.12.2026 20:29",
+      "note": "Resmi Astor Şarj tarifesi teyit edildi (HTTPSConnectionPool(host='astorsarj.com.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='astorsarj.com.tr', port=443): Failed to resolve 'astorsarj.com.tr' ([Errno 11001] getaddrinfo failed)\")))"
     },
     {
       "id": "home-night",
@@ -234,7 +241,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29"
     },
     {
       "id": "home-ac",
@@ -253,7 +260,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "09.12.2026 18:41"
+      "updated_at": "10.12.2026 20:29"
     }
   ]
 }

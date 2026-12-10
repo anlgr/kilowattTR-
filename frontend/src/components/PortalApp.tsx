@@ -61,6 +61,7 @@ interface TariffPayload {
     display_date: string;
     currency: string;
     unit: string;
+    gasoline_tl_per_liter?: number;
   };
   operators: ScrapedOperator[];
   residential: ScrapedOperator[];
@@ -579,8 +580,8 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
   }
   baseUnitPrice = Math.round(baseUnitPrice * 100) / 100;
 
-  // Added energy & metrics (Aralık 2026 İstanbul güncel benzin: 72.70 ₺/L)
-  const GAS_PRICE_TL = 72.70;
+  // Added energy & metrics (Canlı İstanbul benzin litre fiyatı, varsayılan: 72.70 ₺/L)
+  const GAS_PRICE_TL = tariffData?.metadata?.gasoline_tl_per_liter || 72.70;
   const socDelta = Math.max(0, (targetSoc - startSoc) / 100);
   const netBatteryKwh = selectedVehicle.battery_net_kwh;
   const rawKwh = socDelta * netBatteryKwh;
@@ -2436,20 +2437,29 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
             </div>
 
             {/* 4. AKARYAKIT VS ELEKTRİK BİLGİ KUTUSU */}
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-xs space-y-1.5">
-              <span className="text-[10px] font-bold text-emerald-800 uppercase tracking-widest block">
-                100 KM YOL MALİYETİ (ARALIK 2026)
-              </span>
-              <div className="text-lg font-black text-slate-900">
-                Evde Gece Şarjı: <span className="text-emerald-700 font-mono">~59 ₺</span>
-              </div>
-              <div className="text-xs text-slate-600">
-                Benzinli (7.5L @ 72.70 ₺): <strong className="text-slate-800 font-mono">~545 ₺</strong>
-              </div>
-              <div className="text-[11px] text-slate-600 pt-1">
-                Elektrikli araç evden gece tarifesiyle şarj edildiğinde <strong className="text-emerald-900">9 kattan fazla</strong> yakıt tasarrufu sağlar.
-              </div>
-            </div>
+            {(() => {
+              const homeNightRate =
+                allOperators.find((op) => op.id === 'home-night')?.ac_rate_tl || 3.26;
+              const home100KmCost = Math.round((16.5 / 0.90) * homeNightRate);
+              const gas100KmCost = Math.round(7.5 * GAS_PRICE_TL);
+              const savingsFactor = Math.max(2, Math.floor(gas100KmCost / Math.max(1, home100KmCost)));
+              return (
+                <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-xs space-y-1.5">
+                  <span className="text-[10px] font-bold text-emerald-800 uppercase tracking-widest block">
+                    100 KM YOL MALİYETİ (GÜNCEL)
+                  </span>
+                  <div className="text-lg font-black text-slate-900">
+                    Evde Gece Şarjı: <span className="text-emerald-700 font-mono">~{home100KmCost} ₺</span>
+                  </div>
+                  <div className="text-xs text-slate-600">
+                    Benzinli (7.5L @ {GAS_PRICE_TL.toFixed(2)} ₺): <strong className="text-slate-800 font-mono">~{gas100KmCost} ₺</strong>
+                  </div>
+                  <div className="text-[11px] text-slate-600 pt-1">
+                    Elektrikli araç evden gece tarifesiyle şarj edildiğinde <strong className="text-emerald-900">{savingsFactor} kattan fazla</strong> yakıt tasarrufu sağlar.
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         </div>
 
