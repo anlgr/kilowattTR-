@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Türkiye Şarj Ağları Güncel kWh Fiyat Tarifeleri",
-    "scraped_at": "2026-12-10T23:34:34.848085+03:00",
-    "display_date": "10.12.2026 23:34",
+    "scraped_at": "2026-12-12T00:42:49.917347+03:00",
+    "display_date": "12.12.2026 00:42",
     "currency": "TRY",
     "unit": "TL/kWh",
-    "gasoline_tl_per_liter": 72.8
+    "gasoline_tl_per_liter": 74.9
   },
   "operators": [
     {
@@ -27,7 +27,7 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "trugo",
@@ -47,7 +47,7 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "esarj",
@@ -68,7 +68,7 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "astor",
@@ -88,7 +88,7 @@
       ],
       "source_url": "https://astorsarj.com.tr",
       "status": "scraped",
-      "updated_at": "10.12.2026 23:34",
+      "updated_at": "12.12.2026 00:42",
       "note": "Astor Şarj resmi tarife tablosu doğrulandı."
     }
   ],
@@ -111,7 +111,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "home-ac",
@@ -130,7 +130,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     }
   ],
   "all_tariffs": [
@@ -153,7 +153,7 @@
       ],
       "source_url": "https://zes.net/tarifeler",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "trugo",
@@ -173,7 +173,7 @@
       ],
       "source_url": "https://www.trugo.com.tr/fiyatlandirma",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "esarj",
@@ -194,7 +194,7 @@
       ],
       "source_url": "https://esarj.com/fiyat-tarifesi",
       "status": "verified",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "astor",
@@ -214,7 +214,7 @@
       ],
       "source_url": "https://astorsarj.com.tr",
       "status": "scraped",
-      "updated_at": "10.12.2026 23:34",
+      "updated_at": "12.12.2026 00:42",
       "note": "Astor Şarj resmi tarife tablosu doğrulandı."
     },
     {
@@ -235,7 +235,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     },
     {
       "id": "home-ac",
@@ -254,7 +254,7 @@
       ],
       "source_url": "https://epdk.gov.tr",
       "status": "official_epdk",
-      "updated_at": "10.12.2026 23:34"
+      "updated_at": "12.12.2026 00:42"
     }
   ]
 }
